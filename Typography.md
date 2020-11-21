@@ -12,3 +12,4 @@ or design. Be sure to ask about any changes you make the underlying files too.
 ```jsx
   <HeadingOne>Hello World!</HeadingOne>
 ```
+![](https://media1.tenor.com/images/51e6ddbd83a76815de6f286e61f2d203/tenor.gif?itemid=13568891)
