@@ -3,7 +3,5 @@ This is a utility function that generates server links for our discord. In the f
 
 Example:
 ```jsx
-  <SaferLink href={genDiscordURI('dg')}>
-     Checkout The DG Discord
-  </SaferLink>
+           <Button onClick={() => goURI(genDiscordURI('dg'))} color={Colors.STRONG_BLUE}>Join Our Discord!</Button>
 ```
